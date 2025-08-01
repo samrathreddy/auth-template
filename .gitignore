@@ -1,0 +1,6 @@
+.kiro
+node_modules/
+.next
+.env
+*.md
+.swc
